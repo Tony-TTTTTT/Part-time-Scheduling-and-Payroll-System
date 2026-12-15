@@ -8,7 +8,7 @@ print (today)
 shift = {'employee_ID': '20000103','date': '2026-12-15', 'start-time': '07:00', 'end_time': '16:30'}
 log = {'employee_ID': '','date': '', 'time': ''}
 
-print (time_now)
+print(f"Current Time: {time_now}")
 
 employee_ID = input('Input your employee_ID')
 
