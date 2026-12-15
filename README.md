@@ -1,3 +1,4 @@
+Will be continue soon!
 # Part-Time Scheduling and Payroll System
 
 A Python-based system designed to manage part-time employee shift schedules, record daily attendance logs, and automate payroll calculations.
@@ -12,3 +13,4 @@ shift_payroll/
 ├── test/                  # Unit tests and edge-case verification scripts
 ├── .gitignore             # Git exclusions for local data and environment files
 └── README.md              # Project documentation
+
