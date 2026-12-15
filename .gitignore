@@ -1,0 +1,8 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Private shift records, reports, and logs
+data/*.json
+data/*.csv
+*.log
